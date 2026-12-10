@@ -13,6 +13,7 @@
   <link rel="stylesheet" href="./css/componentes/hero.css">
   <link rel="stylesheet" href="./css/componentes/product-category.css">
   <link rel="stylesheet" href="./css/componentes/product-grid.css">
+  <link rel="stylesheet" href="./css/componentes/footer.css">
 </head>
 
 <body>
@@ -111,17 +112,80 @@
       <div class="card sneaker-color"></div>
       <div class="card sneaker-white"></div>
       <div class="card sneaker-silver"></div>
-      </section>
+    </section>
   </main>
 
-  <footer class="site-footer">
-    <address class="contact-information">
-      <!-- Informações de contato -->
-    </address>
+  <footer class="site-footer" id="footer">
+    <div class="footer-content">
+      <div class="footer-right">
+        <form class="newsletter-form">
+          <label for="newsletter-email">Inscreva-se em nosso e-mail</label>
+          <input type="email" id="newsletter-email" name="email" placeholder="email@email.com">
+        </form>
+        <div class="footer-social">
+          <span>Redes sociais</span>
+          <ul>
+            <li>
+              <a href="#"><img src="./images/ícons/instagram.svg" alt="Instagram" /></a>
+            </li>
+            <li>
+              <a href="#"><img src="./images/ícons/whatssap.svg" alt="WhatsApp" /></a>
+            </li>
+            <li>
+              <a href="#"><img src="./images/ícons/tiktok.svg" alt="TikTok" /></a>
+            </li>
+            <li>
+              <a href="#"><img src="./images/ícons/facebook.svg" alt="Facebook" /></a>
+            </li>
+          </ul>
+        </div>
+      </div>
 
-    <nav class="footer-navigation">
-      <!-- Links do rodapé -->
-    </nav>
+      <nav class="footer-nav" id="footer">
+        <ul>
+          <li class="footer-item">
+            <strong>Masculino</strong>
+            <ul>
+              <li><a href="#">Casual</a></li>
+              <li><a href="#">Esporte</a></li>
+              <li><a href="#">Moderno</a></li>
+              <li><a href="#">Futurista</a></li>
+            </ul>
+          </li>
+          <li class="footer-item">
+            <strong>Feminino</strong>
+            <ul>
+              <li><a href="#">Casual</a></li>
+              <li><a href="#">Esporte</a></li>
+              <li><a href="#">Moderno</a></li>
+              <li><a href="#">Futurista</a></li>
+            </ul>
+          </li>
+          <li class="footer-item">
+            <strong>Outlet</strong>
+            <ul>
+              <li><a href="#">Masculino</a></li>
+              <li><a href="#">Feminino</a></li>
+            </ul>
+          </li>
+          <li class="footer-item">
+            <strong>Nossas lojas</strong>
+            <ul>
+              <li><a href="#">Loja física</a></li>
+              <li><a href="#">Loja online</a></li>
+            </ul>
+          </li>
+          <li class="footer-item">
+            <strong>Sobre</strong>
+            <ul>
+              <li><a href="#">Quem somos</a></li>
+              <li><a href="#">Missão</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+    </div>
+    <p class="footer-copyright">Copyright. All Rights Reserved</p>
   </footer>
 </body>
 
