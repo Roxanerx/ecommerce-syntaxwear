@@ -4,7 +4,7 @@
     top: 60px;
     left: 50%;
     transform: translateX(-50%);
-    width: calc(100% - 210px);
+    width: min(calc(100% - 80px), 1280px);
     border-radius: 15px;
     z-index: 999;
     display: flex;
@@ -79,7 +79,7 @@
 
 @media (max-width:1280px) {
     .header {
-        width: calc(100% - 40px);
+        width: min(calc(100% - 40px), 1360px);
     }
 
 .menu-icon {
