@@ -25,13 +25,13 @@ Os estilos estão organizados em arquivos base e arquivos separados por componen
 
 ## Executar localmente
 
-Abra `Index.html` em um navegador. Não é necessário instalar dependências nem compilar o projeto. O carregamento da fonte Ubuntu do Google Fonts requer conexão com a internet.
+Abra `index.html` em um navegador. Não é necessário instalar dependências nem compilar o projeto. O carregamento da fonte Ubuntu do Google Fonts requer conexão com a internet.
 
 ## Estrutura do projeto
 
 ```text
 .
-├── Index.html
+├── index.html
 ├── README.md
 ├── css/
 │   ├── base.css
