@@ -1,6 +1,6 @@
 /* hero.css */
 .hero-section {
-    background: url(../../images/banners/hero.jpeg.jpg) no-repeat center;
+    background: url(../../Images/banners/hero.jpeg.jpg) no-repeat center;
     background-size: cover;
     height: 500px;
     position: relative;
@@ -43,7 +43,7 @@
 @media (max-width:768px){
     .hero-section{
         height: 660px;
-        background-image: url(../../images/banners/hero-mobile.jpg);
+        background-image: url(../../Images/banners/hero-mobile.jpg);
     }
 
 

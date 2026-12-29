@@ -32,22 +32,22 @@
 }
 
 .casual{
-    background: url(../../images/products/casual.jpg) no-repeat center;
+    background: url(../../Images/products/casual.jpg) no-repeat center;
     background-size: cover;
 }
 
 .esporte{
-    background: url(../../images/products/esportivo.jpg) no-repeat center;
+    background: url(../../Images/products/esportivo.jpg) no-repeat center;
     background-size: cover;
 }
 
 .moderno{
-    background: url(../../images/products/moderno.jpg) no-repeat center;
+    background: url(../../Images/products/moderno.jpg) no-repeat center;
     background-size: cover;
 }
 
 .futurista{
-    background: url(../../images/products/futurista.jpg) no-repeat center;
+    background: url(../../Images/products/futurista.jpg) no-repeat center;
     background-size: cover;
 }
 

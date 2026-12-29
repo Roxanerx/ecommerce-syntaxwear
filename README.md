@@ -43,7 +43,7 @@ Abra `index.html` em um navegador. Não é necessário instalar dependências ne
 │       ├── hero.css
 │       ├── product-category.css
 │       └── product-grid.css
-└── images/
+└── Images/
     ├── banners/
     ├── favicons/
     ├── logo/
