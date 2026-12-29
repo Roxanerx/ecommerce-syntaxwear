@@ -32,7 +32,7 @@ Abra `index.html` em um navegador. Não é necessário instalar dependências ne
 ```text
 .
 ├── index.html
-├── README.md
+├── readme.md
 ├── css/
 │   ├── base.css
 │   ├── reset.css
@@ -43,7 +43,7 @@ Abra `index.html` em um navegador. Não é necessário instalar dependências ne
 │       ├── hero.css
 │       ├── product-category.css
 │       └── product-grid.css
-└── Images/
+└── images/
     ├── banners/
     ├── favicons/
     ├── logo/
